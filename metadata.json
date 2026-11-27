@@ -1,0 +1,8 @@
+{
+  "name": "Petualangan Magnet: Misi Menjadi Ilmuwan Cilik",
+  "description": "Media Pembelajaran Interaktif IPAS Kelas IV SD (Fase B) tentang Menyelidiki Gaya Magnet bersama robot MAGO dan narator guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
